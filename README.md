@@ -1,11 +1,21 @@
-# DASE7503 — Robotic Systems Integration
+# hkueg
 
-Course materials for **DASE7503 Robotic Systems Integration** (HKU): lecture notes,
-exam revision material, homework and the group project package.
+Course materials repository. Everything for a course lives in its own top-level
+folder (e.g. [`7503/`](7503/)).
 
 ## Contents
 
-### Lecture notes
+| Folder | Course |
+| --- | --- |
+| [`7503/`](7503/) | DASE7503 — Robotic Systems Integration (HKU) |
+
+---
+
+# DASE7503 — Robotic Systems Integration
+
+Lecture notes, exam revision material, homework and the group project package.
+
+## Lecture notes — `7503/`
 | File | Topic |
 | --- | --- |
 | `lecture1introduction.pdf` | Introduction |
@@ -18,7 +28,7 @@ exam revision material, homework and the group project package.
 | `Lecture8DASE7503 Localisation and Navigation_2026.pdf` | Localisation and navigation |
 | `Lecture8DASE7503 OpenCV, Computer Vision and YOLO.pdf` | OpenCV, computer vision and YOLO |
 
-### Exam revision
+## Exam revision — `7503/`
 - `7503re.pdf` — revision notes
 - `DASE7503 Robotic Systems Integration — Exam Reference Answers.pdf`
 - `DASE7503 Robotic Systems Integration — Predicted Essay Questions & Answers.pdf`
@@ -28,14 +38,14 @@ exam revision material, homework and the group project package.
   `7503exambase_lastyear.pdf`)
 - `7503复习资料.zip` — zipped copy of the folder above
 
-### Assignments
+## Assignments — `7503/`
 - `hw1.docx`, `hw1.pdf` — homework 1
 - `HKU.py` — DASE7503 Assignment Question 1: ROS2 Jazzy + turtlesim controller that
   drives the turtle along the path "HKU" (proportional `rotate -> move` go-to-point
   control, `/turtle1/set_pen` for pen up/down)
 - `5dec9b58dbb48e1ff6a09734fefe2697.jpg` — figure/image used with the homework
 
-### Group project — `bigproject/`
+## Group project — `7503/bigproject/`
 - `Materials-20260928/` — project brief, QR code and gamefield specification,
   materials list and sample QR codes
 - `MicroROS-Board-main/` — microROS control board courseware: development
