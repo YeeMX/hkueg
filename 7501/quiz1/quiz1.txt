@@ -1,0 +1,3 @@
+industrial robot的特点
+resolver and optional encoder的difference
+accuracy还是repeatability重要 需要多少方向
